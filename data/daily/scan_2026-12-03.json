@@ -1,7 +1,7 @@
 {
   "scan_date": "2026-12-03",
-  "generated_at": "2026-12-03T21:24:54",
-  "universe_size": 499,
+  "generated_at": "2026-12-04T10:58:21",
+  "universe_size": 498,
   "top_n": 20,
   "momentum_weights": {
     "1": 12,
@@ -11,13 +11,13 @@
   },
   "market": {
     "ticker": "SPY",
-    "price": 739.27,
+    "price": 739.18,
     "phase": 1,
     "phase_name": "Base Building",
     "confidence": 85,
     "sma_50": 754.68,
     "sma_200": 732.18,
-    "distance_from_50sma": -2.04
+    "distance_from_50sma": -2.05
   },
   "results": [
     {
@@ -71,7 +71,7 @@
         "🟢 매출: 3Q 평균 237.3% QoQ (-42.5% → -63.2% → 817.5%)",
         "🟢 EPS: +175% YoY (강한 이익 성장)",
         "⚠ 재고 증가 (11.8% QoQ)",
-        "✓ 상승일 거래량 우위 (비율 2.10)",
+        "✓ 상승일 거래량 우위 (비율 2.09)",
         "⚠ 상대강도 하락: -0.121 (SPY 대비 부진)",
         "🟢 양호한 손익비: 3.0:1",
         "🟢 52주 고가 근접: 고가 대비 12.4%"
@@ -87,7 +87,7 @@
       "phase": 3,
       "phase_name": "Distribution/Top",
       "phase_confidence": 100,
-      "sepa_score": 85.2,
+      "sepa_score": 85.4,
       "is_buy": false,
       "blocked_reason": "Phase 3 (미너비니는 Phase 2만 매수)",
       "template_score": 87,
@@ -110,7 +110,7 @@
         "fundamental": 37.7,
         "risk_reward": 0.0,
         "relative_strength": 10,
-        "volume": 8.8,
+        "volume": 9.0,
         "entry": 3.7,
         "vcp": 0.0
       },
@@ -133,7 +133,7 @@
         "다소 과열: 50일선 +25.1%",
         "🟢 매출: 3Q 평균 10.1% QoQ (15.7% → 13.6% → 1.0%)",
         "🟢 EPS: +21% YoY",
-        "✓ 상승일 거래량 우위 (비율 1.38)",
+        "✓ 상승일 거래량 우위 (비율 1.40)",
         "✓ 강한 상대강도: 1.743 (SPY 대비 초과수익)",
         "🟢 52주 고가권: 고가 대비 2.6% (피벗 존)"
       ],
@@ -194,7 +194,7 @@
         "다소 과열: 50일선 +24.8%",
         "🟢 매출: 3Q 평균 9.7% QoQ (11.1% → 4.4% → 13.6%)",
         "🟢 EPS: +76% YoY (강한 이익 성장)",
-        "✓ 상승일 거래량 우위 (비율 1.55)",
+        "✓ 상승일 거래량 우위 (비율 1.53)",
         "✓ 강한 상대강도: 0.347 (SPY 대비 초과수익)",
         "🔴 부족한 손익비: 0.0:1 (최소 2:1 필요)",
         "진입 구간 이탈: 50일선 24.8%"
@@ -308,7 +308,7 @@
       "gap_from_52w_high": -0.3,
       "sma_50": 244.42,
       "sma_200": 209.77,
-      "vcp_quality": 19.8,
+      "vcp_quality": 19.7,
       "is_vcp": false,
       "breakout": null,
       "reasons": [
@@ -367,7 +367,7 @@
       "mid_target": 180.15,
       "risk_amount": 16.46,
       "risk_reward_ratio": 1.89,
-      "rs_slope": 1.361,
+      "rs_slope": 1.362,
       "gap_from_52w_high": -16.5,
       "sma_50": 156.58,
       "sma_200": 134.21,
@@ -382,7 +382,7 @@
         "🟢 EPS: +39% YoY",
         "⚠ 재고 급증 (38.7% QoQ — 수요 둔화 우려)",
         "거래량 중립 (비율 1.00)",
-        "✓ 강한 상대강도: 1.361 (SPY 대비 초과수익)",
+        "✓ 강한 상대강도: 1.362 (SPY 대비 초과수익)",
         "🔴 부족한 손익비: 1.9:1 (최소 2:1 필요)",
         "양호한 진입 구간: 50일선 5.1%"
       ],
@@ -397,7 +397,7 @@
       "phase": 2,
       "phase_name": "Uptrend/Breakout",
       "phase_confidence": 100,
-      "sepa_score": 111.7,
+      "sepa_score": 111.9,
       "is_buy": true,
       "blocked_reason": null,
       "template_score": 100,
@@ -420,7 +420,7 @@
         "fundamental": 39.0,
         "risk_reward": 9.0,
         "relative_strength": 10,
-        "volume": 9.2,
+        "volume": 9.4,
         "entry": 4.4,
         "vcp": 0.0
       },
@@ -443,7 +443,7 @@
         "🟢 50 SMA Breakout (거래량 확인)",
         "🟢 매출: 3Q 평균 6.0% QoQ (5.8% → 6.1% → 6.2%)",
         "🟢 EPS: +157% YoY (강한 이익 성장)",
-        "✓ 상승일 거래량 우위 (비율 1.42)",
+        "✓ 상승일 거래량 우위 (비율 1.44)",
         "✓ 강한 상대강도: 0.518 (SPY 대비 초과수익)",
         "🟢 양호한 손익비: 3.0:1",
         "🟢 52주 고가 근접: 고가 대비 5.4%"
@@ -644,7 +644,7 @@
       "phase": 2,
       "phase_name": "Uptrend/Breakout",
       "phase_confidence": 85,
-      "sepa_score": 101.9,
+      "sepa_score": 101.8,
       "is_buy": true,
       "blocked_reason": null,
       "template_score": 100,
@@ -667,7 +667,7 @@
         "fundamental": 35.4,
         "risk_reward": 15,
         "relative_strength": 10,
-        "volume": 8.0,
+        "volume": 7.9,
         "entry": 4.5,
         "vcp": 0.0
       },
@@ -677,7 +677,7 @@
       "mid_target": 202.34,
       "risk_amount": 13.1,
       "risk_reward_ratio": 4.03,
-      "rs_slope": 0.716,
+      "rs_slope": 0.717,
       "gap_from_52w_high": -1.4,
       "sma_50": 158.59,
       "sma_200": 138.59,
@@ -690,8 +690,8 @@
         "🟡 매출: 3Q 평균 2.8% QoQ (20.5% → -16.5% → 4.3%)",
         "🟢 EPS: +75% YoY (강한 이익 성장)",
         "⚠ 재고 증가 (7.6% QoQ)",
-        "상승일 거래량 소폭 우위 (비율 1.30)",
-        "✓ 강한 상대강도: 0.716 (SPY 대비 초과수익)",
+        "상승일 거래량 소폭 우위 (비율 1.29)",
+        "✓ 강한 상대강도: 0.717 (SPY 대비 초과수익)",
         "🟢 우수한 손익비: 4.0:1",
         "🟢 52주 고가권: 고가 대비 1.4% (피벗 존)"
       ],
@@ -739,7 +739,7 @@
       "mid_target": 650.52,
       "risk_amount": 50.97,
       "risk_reward_ratio": 3.33,
-      "rs_slope": 0.478,
+      "rs_slope": 0.479,
       "gap_from_52w_high": -0.2,
       "sma_50": 492.11,
       "sma_200": 451.08,
@@ -753,7 +753,7 @@
         "🔴 EPS: -8% YoY",
         "⚠ 재고 증가 (13.4% QoQ)",
         "⚠ 하락일 거래량 우위 (비율 0.88 — 분산 매도)",
-        "✓ 강한 상대강도: 0.478 (SPY 대비 초과수익)",
+        "✓ 강한 상대강도: 0.479 (SPY 대비 초과수익)",
         "🟢 양호한 손익비: 3.3:1",
         "🟢 52주 고가권: 고가 대비 0.2% (피벗 존)"
       ],
@@ -892,7 +892,7 @@
       "phase": 1,
       "phase_name": "Base Building",
       "phase_confidence": 70,
-      "sepa_score": 62.3,
+      "sepa_score": 62.4,
       "is_buy": false,
       "blocked_reason": "Phase 1 (미너비니는 Phase 2만 매수)",
       "template_score": 50,
@@ -915,7 +915,7 @@
         "fundamental": 39.9,
         "risk_reward": 0.0,
         "relative_strength": 10,
-        "volume": 8.2,
+        "volume": 8.3,
         "entry": 0.0,
         "vcp": 0.0
       },
@@ -938,7 +938,7 @@
         "🟢 매출: 3Q 평균 12.1% QoQ (7.1% → 13.3% → 15.9%)",
         "🟢 EPS: +60% YoY (강한 이익 성장)",
         "⚠ 재고 급증 (29.5% QoQ — 수요 둔화 우려)",
-        "✓ 상승일 거래량 우위 (비율 1.32)",
+        "✓ 상승일 거래량 우위 (비율 1.33)",
         "✓ 강한 상대강도: 1.316 (SPY 대비 초과수익)",
         "🔴 부족한 손익비: 1.4:1 (최소 2:1 필요)",
         "진입 구간 이탈: 50일선 9.7%"
@@ -1016,7 +1016,7 @@
       "phase": 2,
       "phase_name": "Uptrend/Breakout",
       "phase_confidence": 85,
-      "sepa_score": 95.1,
+      "sepa_score": 92.5,
       "is_buy": true,
       "blocked_reason": null,
       "template_score": 100,
@@ -1039,7 +1039,7 @@
         "fundamental": 32.4,
         "risk_reward": 9.0,
         "relative_strength": 10,
-        "volume": 9.5,
+        "volume": 6.9,
         "entry": 4.3,
         "vcp": 0.0
       },
@@ -1062,7 +1062,7 @@
         "🔴 매출: 3Q 평균 -0.0% QoQ",
         "🟢 EPS: +107% YoY (강한 이익 성장)",
         "⚠ 재고 증가 (5.2% QoQ)",
-        "✓ 상승일 거래량 우위 (비율 1.45)",
+        "상승일 거래량 소폭 우위 (비율 1.19)",
         "✓ 강한 상대강도: 0.741 (SPY 대비 초과수익)",
         "🟢 양호한 손익비: 3.0:1",
         "🟢 52주 고가권: 고가 대비 1.3% (피벗 존)"
@@ -1172,7 +1172,7 @@
       "mid_target": 247.39,
       "risk_amount": 6.45,
       "risk_reward_ratio": 10.0,
-      "rs_slope": 0.224,
+      "rs_slope": 0.225,
       "gap_from_52w_high": -3.4,
       "sma_50": 200.0,
       "sma_200": 170.4,
@@ -1186,7 +1186,7 @@
         "🔴 EPS: -31% YoY",
         "재고 중립 (-1.2% QoQ)",
         "⚠ 하락일 거래량 우위 (비율 0.82 — 분산 매도)",
-        "✓ 강한 상대강도: 0.224 (SPY 대비 초과수익)",
+        "✓ 강한 상대강도: 0.225 (SPY 대비 초과수익)",
         "🟢 탁월한 손익비: 10.0:1 (상승 $64.54 / 위험 $6.45)",
         "🟢 52주 고가권: 고가 대비 3.4% (피벗 존)"
       ],
