@@ -1,7 +1,7 @@
 {
   "scan_date": "2026-12-28",
-  "generated_at": "2026-12-29T04:09:55",
-  "universe_size": 500,
+  "generated_at": "2026-12-30T02:32:10",
+  "universe_size": 501,
   "top_n": 20,
   "momentum_weights": {
     "1": 12,
@@ -643,7 +643,7 @@
       "phase": 1,
       "phase_name": "Base Building",
       "phase_confidence": 75,
-      "sepa_score": 77.4,
+      "sepa_score": 77.3,
       "is_buy": false,
       "blocked_reason": "Phase 1 (미너비니는 Phase 2만 매수)",
       "template_score": 87,
